@@ -21,4 +21,4 @@ jobs:
       - run: npm run typecheck
       - run: npm test
       - run: npx vite build
-      - run: npm run demo:verify
+      - run: npm run assets:verify

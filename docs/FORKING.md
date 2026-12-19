@@ -29,11 +29,11 @@ Step-by-step commands are in [Deployment](DEPLOYMENT.md).
 | Public in this repository | Never committed |
 |---|---|
 | Application, Worker and validation source code | API keys, passcodes, `.env`, `.dev.vars` |
-| D1 schemas and deployment configuration structure | Real business-card photographs |
-| Twelve synthetic demonstration cards in `demo/` | Ground truth derived from real contacts |
-| README images and the launch film: company cards shown with permission, personal details replaced with sample ones | D1 contents, recovery CSVs, provider payloads |
+| D1 schemas and deployment configuration structure | Original card photographs, including the evaluation set |
+| README images and the launch film (company cards shown with permission, sample personal details) | Ground truth derived from real contacts |
+| Documentation and the changelog | D1 contents, recovery CSVs, provider payloads |
 
-The demo asset pipeline (`npm run demo:assets`, `npm run demo:verify`) resizes images, converts them to WebP, strips metadata and enforces size limits, so public media stays small and clean.
+CI runs `npm run assets:verify` to check that README images are WebP, free of hidden metadata and within size limits, so public media stays small and clean.
 
 ## Staying up to date
 

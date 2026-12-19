@@ -27,7 +27,7 @@ Cloudflare D1 database identifiers and Worker names are deployment coordinates, 
 
 ## Public demo boundary
 
-The cards in `demo/` are synthetic. README images and the launch film show company cards with each company's permission, with personal names, emails and mobile numbers replaced by sample details. Public screenshots must not show real personal contact details, event names, database contents, credentials, account identifiers beyond non-secret deployment names, or developer tools containing secrets.
+README images and the launch film show company cards with each company's permission, with personal names, emails and mobile numbers replaced by sample details. Public screenshots must not show real personal contact details, event names, database contents, credentials, account identifiers beyond non-secret deployment names, or developer tools containing secrets.
 
 ## Reporting a vulnerability
 

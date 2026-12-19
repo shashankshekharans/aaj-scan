@@ -17,8 +17,7 @@ eval/results/*
 eval/ground-truth.json
 eval/ground-truth-review.md
 
-# Unprocessed design exports (optimised copies live in demo/ and public/)
-Synthetic Cards/
+# Unprocessed design exports (optimised copies live in brand/ and public/)
 /*.png
 
 # Local editor and tool settings

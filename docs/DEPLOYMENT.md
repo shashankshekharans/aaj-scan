@@ -81,7 +81,7 @@ Verify on a real phone:
 
 1. Invalid passcodes fail and repeated invalid attempts are throttled.
 2. A valid team passcode unlocks scanning.
-3. A synthetic card can be captured, reviewed, edited and approved.
+3. A test card (your own, or one with sample details) can be captured, reviewed, edited and approved.
 4. CSV download/native share works.
 5. Approved text reports **Backed Up**.
 6. The separate administrator passcode can list an event and download its recovery CSV.

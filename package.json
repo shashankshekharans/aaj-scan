@@ -10,8 +10,7 @@
     "deploy": "npm run build && wrangler deploy",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
-    "demo:assets": "node scripts/prepare-demo-assets.mjs",
-    "demo:verify": "node scripts/verify-demo-assets.mjs",
+    "assets:verify": "node scripts/verify-readme-assets.mjs",
     "eval": "tsx eval/run.ts",
     "brand:assets": "node scripts/prepare-brand-assets.mjs"
   },

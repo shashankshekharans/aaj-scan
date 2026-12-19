@@ -103,8 +103,6 @@ The phone prepares each image and reads it locally first. A Cloudflare Worker au
 
 The code is MIT-licensed and built to be forked. Every deployment gets its own Worker, databases and secrets, so your contacts never touch ours. Start with [Using it for your organisation](docs/FORKING.md), then follow [Deployment](docs/DEPLOYMENT.md).
 
-Need cards to practise on? Twelve fictional business cards in [`demo/synthetic-cards`](demo/synthetic-cards) let you try the whole flow, record your own demos or run workshops without exposing anyone's details.
-
 ### Run locally
 
 Requires Node.js 24 or later.
@@ -127,7 +125,6 @@ npm run dev
 | `migrations/` | D1 schemas for usage metadata and approved-contact backup |
 | `eval/` | Provider evaluation harness (real cards and ground truth stay private) |
 | `brand/` | Source logos; `npm run brand:assets` regenerates optimised app assets |
-| `demo/` | Fictional business cards for testing and workshops |
 | `docs/assets/` | README images and the launch film |
 
 ## Documentation
@@ -155,7 +152,7 @@ No. Production secrets are encrypted Cloudflare Worker secrets and have never be
 <details>
 <summary><strong>Whose business cards are in the images and the film?</strong></summary>
 
-Real company cards, shown with each company's permission. The personal names, emails and mobile numbers printed on them were replaced with sample details before any image was made. Company names, addresses and company phone lines are the companies' own. The cards in `demo/synthetic-cards` are fully fictional. The evaluation cards, ground truth and results stay private and git-ignored.
+Real company cards, shown with each company's permission. The personal names, emails and mobile numbers printed on them were replaced with sample details before any image was made. Company names, addresses and company phone lines are the companies' own. The evaluation cards, ground truth and results stay private and git-ignored.
 </details>
 
 <details>

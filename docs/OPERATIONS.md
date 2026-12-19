@@ -3,7 +3,7 @@
 ## Routine checks
 
 - Confirm the live Worker responds and the app reports **Online**.
-- Use synthetic cards for smoke tests.
+- Use your own card or one with sample details for smoke tests, never a real contact's card.
 - Review provider dashboards for real quota and billing information.
 - Keep a CSV until every approved card shows **Backed Up**.
 - Review D1 retention monthly.

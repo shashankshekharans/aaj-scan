@@ -2,6 +2,16 @@
 
 All notable changes to AAJ Contact Scan are recorded here.
 
+## [Unreleased]
+
+### Changed
+
+- README rebuilt around the launch film and real app screens. Company cards appear with permission, with sample personal details.
+
+### Removed
+
+- The synthetic demonstration cards in `demo/` and the script that generated them. The README asset check now covers only `docs/assets/`.
+
 ## [1.0.0] - 2026-11-04
 
 ### Added
