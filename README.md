@@ -56,11 +56,13 @@ The method and full results are in [Evaluation results](docs/EVALUATION_RESULTS.
 
 ## See it work
 
-### On the phone - capture, review, approve
+### The launch film - the Monday after the expo
 
 <p align="center">
-  <img src="docs/assets/contact-scan-demo.webp" alt="AAJ Contact Scan on a phone: a synthetic card goes into the app, the AI reads it, flags what it is unsure about, the contact is approved and exported to a HubSpot CSV" width="430" />
+  <a href="docs/assets/aaj-scan-launch.mp4"><img src="docs/assets/aaj-scan-launch-preview.webp" alt="AAJ Scan launch film: a bundle of business cards from an expo, a contact typed by hand with a typo, then the same card read by AAJ Scan on a phone, approved and exported with the rest of the stack to a HubSpot CSV" width="960" /></a>
 </p>
+
+<p align="center"><sub>Silent preview. <a href="docs/assets/aaj-scan-launch.mp4">Watch the full film with sound (MP4, 37 s)</a>.</sub></p>
 
 ### On the desktop - the same flow, larger
 
@@ -68,7 +70,7 @@ The method and full results are in [Evaluation results](docs/EVALUATION_RESULTS.
   <img src="docs/assets/contact-scan-desktop-demo.webp" alt="AAJ Contact Scan in a desktop browser: the same flow, from a synthetic card to an approved contact in a HubSpot CSV" width="960" />
 </p>
 
-<p align="center"><sub>Real recordings of the app with a synthetic demonstration card. No real contact data is shown.</sub></p>
+<p align="center"><sub>Real recordings of the app. In the launch film, company cards are shown with permission; the person names, emails and mobile numbers on them are sample details. The desktop demo uses a synthetic card.</sub></p>
 
 ## Why teams trust it
 
