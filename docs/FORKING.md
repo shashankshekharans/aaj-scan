@@ -31,7 +31,7 @@ Step-by-step commands are in [Deployment](DEPLOYMENT.md).
 | Application, Worker and validation source code | API keys, passcodes, `.env`, `.dev.vars` |
 | D1 schemas and deployment configuration structure | Real business-card photographs |
 | Twelve synthetic demonstration cards in `demo/` | Ground truth derived from real contacts |
-| Screenshots and demos recorded with synthetic data | D1 contents, recovery CSVs, provider payloads |
+| README images and the launch film: company cards shown with permission, personal details replaced with sample ones | D1 contents, recovery CSVs, provider payloads |
 
 The demo asset pipeline (`npm run demo:assets`, `npm run demo:verify`) resizes images, converts them to WebP, strips metadata and enforces size limits, so public media stays small and clean.
 

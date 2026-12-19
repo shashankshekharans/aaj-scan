@@ -4,7 +4,7 @@
     <img src="public/aaj-scan-logo-90.webp" alt="AAJ Scan" width="300" />
   </picture>
   <br /><br />
-  <img src="docs/assets/readme-hero.webp" alt="A stack of synthetic business cards, the AAJ Contact Scan review screen flagging what it is unsure about and the resulting HubSpot CSV with 200 contacts" width="100%" />
+  <img src="docs/assets/readme-hero.webp" alt="A stack of business cards from an expo with Sumit Kumar's AAJ card on top, the AAJ Scan review screen flagging what it is unsure about and the resulting HubSpot CSV with 10 contacts" width="100%" />
 
   <h3>Every card from the event, in your CRM by Monday - checked, not guessed.</h3>
 
@@ -16,7 +16,7 @@
 
   <p>
     <a href="https://aaj.contact-scan.workers.dev/"><strong>Open the live app</strong></a>
-    · <a href="#see-it-work">See it work</a>
+    · <a href="#watch-the-film">Watch the film</a>
     · <a href="docs/FORKING.md">Use it for your team</a>
     · <a href="#about-aaj-scm">Built by AAJ SCM</a>
   </p>
@@ -26,24 +26,44 @@
 
 ## The Monday after the expo
 
-The stall is packed away. What's left is a rubber-banded stack of business cards: two hundred conversations, each one a possible customer.
+The stall is packed away. The banners are rolled up. What's left on the desk is a rubber-banded stack of business cards: two hundred conversations, each one a possible customer.
 
-Then someone types them up. Name, title, company, email, phone, one card at a time, a couple of minutes each. By card eighty, a `0` becomes an `O`, an email loses a letter and a hot lead quietly bounces. The follow-up goes out days late, if it goes out at all.
+Somebody has to type them up. Name, title, company, email, phone. One card at a time, a couple of minutes each. By card eighty, a `0` becomes an `O`, an email ends in `.con` and a hot lead quietly bounces. The follow-up goes out days late, if it goes out at all.
 
-AAJ's marketing team lived this after every trade show. So we built the tool we wanted.
+AAJ's marketing team lived this Monday after every trade show. So we built the tool we wanted on that desk.
 
-## What AAJ Contact Scan does
+## So we built AAJ Scan
 
-**Point a phone at a card. Check what it read. Send the list to HubSpot.**
+**Snap the card. Check what it read. Send the list to HubSpot.**
 
-1. **Capture** the whole stack on an Android phone, one card at a time or as a fast batch, even with patchy venue Wi-Fi.
-2. **Extract** each card with AI that reads the layout as well as the letters, then cross-checks every value against the text actually printed on the card.
-3. **Review** a clean table. Cards the system is sure about are marked *looks good*; anything uncertain is flagged in plain language, never silently filled in.
-4. **Deliver** a HubSpot-ready CSV in one tap, with every contact tagged to the event it came from.
+1. **Snap** the whole stack on an Android phone, one card at a time or as a fast batch, even on patchy venue Wi-Fi.
+2. **Read** each card with AI that understands the layout as well as the letters, then cross-checks every value against the text actually printed on the card.
+3. **Check** a clean list. Cards it is sure about are marked *looks good*. Anything uncertain is flagged in plain language, never quietly filled in.
+4. **Export** a HubSpot-ready CSV in one tap, with every contact tagged to the event it came from.
+
+## Watch the film
+
+<p align="center">
+  <a href="docs/assets/aaj-scan-launch.mp4"><img src="docs/assets/aaj-scan-launch-preview.webp" alt="AAJ Scan launch film: a bundle of business cards from an expo, a contact typed by hand with a typo, then the same card read by AAJ Scan on a phone, approved and exported with the rest of the stack to a HubSpot CSV" width="960" /></a>
+</p>
+
+<p align="center"><sub>Silent preview. <a href="docs/assets/aaj-scan-launch.mp4"><strong>Watch the full film with sound</strong></a> (MP4, 37 s).</sub></p>
+
+Thirty-seven seconds, one Monday. The stack lands, a contact gets typed by hand with a typo, then the same card goes through AAJ Scan: read, flagged, approved and exported with the rest of the stack.
+
+## See it work
+
+<p align="center">
+  <img src="docs/assets/readme-screens.webp" alt="Three AAJ Scan screens on a phone: the card details screen flagging an email domain to check, a review list of ten approved contacts and the HubSpot export with a Download CSV button" width="100%" />
+</p>
+
+These are real screens from the app, taken from one batch of twelve cards. Ten were approved, one was skipped and one card that named no person was left for a closer look instead of being guessed.
+
+<p align="center"><sub>Every company card here is shown with that company's permission. The personal names, emails and mobile numbers on the cards are sample details.</sub></p>
 
 ## Built on one principle: never guess
 
-AI that sounds confident is easy. AI that admits doubt is useful. Before choosing a model, we tested every candidate on 20 real, hard business cards: dark backgrounds, vertical layouts, stylised fonts, cards listing three people. The measure was **silent errors**, wrong answers that would slip into the CRM unflagged.
+AI that sounds confident is easy. AI that admits doubt is useful. Before choosing a model, we tested every candidate on 20 real, hard business cards: dark backgrounds, vertical layouts, stylised fonts, cards listing three people. The measure was **silent errors**: wrong answers that would slip into the CRM without a flag.
 
 | Engine | Silent errors on 20 real cards | Role |
 |---|---:|---|
@@ -53,24 +73,6 @@ AI that sounds confident is easy. AI that admits doubt is useful. Before choosin
 | On-device OCR alone | 38 | Used only to cross-check the AI |
 
 The method and full results are in [Evaluation results](docs/EVALUATION_RESULTS.md).
-
-## See it work
-
-### The launch film - the Monday after the expo
-
-<p align="center">
-  <a href="docs/assets/aaj-scan-launch.mp4"><img src="docs/assets/aaj-scan-launch-preview.webp" alt="AAJ Scan launch film: a bundle of business cards from an expo, a contact typed by hand with a typo, then the same card read by AAJ Scan on a phone, approved and exported with the rest of the stack to a HubSpot CSV" width="960" /></a>
-</p>
-
-<p align="center"><sub>Silent preview. <a href="docs/assets/aaj-scan-launch.mp4">Watch the full film with sound (MP4, 37 s)</a>.</sub></p>
-
-### On the desktop - the same flow, larger
-
-<p align="center">
-  <img src="docs/assets/contact-scan-desktop-demo.webp" alt="AAJ Contact Scan in a desktop browser: the same flow, from a synthetic card to an approved contact in a HubSpot CSV" width="960" />
-</p>
-
-<p align="center"><sub>Real recordings of the app. In the launch film, company cards are shown with permission; the person names, emails and mobile numbers on them are sample details. The desktop demo uses a synthetic card.</sub></p>
 
 ## Why teams trust it
 
@@ -101,9 +103,9 @@ The phone prepares each image and reads it locally first. A Cloudflare Worker au
 
 ## Use it for your own team
 
-The code is MIT-licensed and designed to be forked. Every deployment gets its own Worker, databases and secrets, so your contacts never touch ours. Start with [Using AAJ Contact Scan for your organisation](docs/FORKING.md), then follow [Deployment](docs/DEPLOYMENT.md).
+The code is MIT-licensed and built to be forked. Every deployment gets its own Worker, databases and secrets, so your contacts never touch ours. Start with [Using it for your organisation](docs/FORKING.md), then follow [Deployment](docs/DEPLOYMENT.md).
 
-Twelve fictional business cards in [`demo/synthetic-cards`](demo/synthetic-cards) let you try the whole flow, record demos or run workshops without exposing anyone's details.
+Need cards to practise on? Twelve fictional business cards in [`demo/synthetic-cards`](demo/synthetic-cards) let you try the whole flow, record your own demos or run workshops without exposing anyone's details.
 
 ### Run locally
 
@@ -127,7 +129,8 @@ npm run dev
 | `migrations/` | D1 schemas for usage metadata and approved-contact backup |
 | `eval/` | Provider evaluation harness (real cards and ground truth stay private) |
 | `brand/` | Source logos; `npm run brand:assets` regenerates optimised app assets |
-| `demo/` | Public-safe synthetic business cards |
+| `demo/` | Fictional business cards for testing and workshops |
+| `docs/assets/` | README images and the launch film |
 
 ## Documentation
 
@@ -141,9 +144,9 @@ npm run dev
 
 ## About AAJ SCM
 
-AAJ Contact Scan is built and run by **[AAJ Supply Chain Management](https://www.aajscm.com/)**, a full-stack supply chain partner for brands growing across India. Our marketing team meets prospects at trade shows and expos across the country. This tool is how those conversations reach our CRM while they're still warm.
+AAJ Scan is built and run by **[AAJ Supply Chain Management](https://www.aajscm.com/)**, a full-stack supply chain partner for brands growing across India. Our marketing team meets prospects at trade shows and expos across the country. This tool is how those conversations reach our CRM while they're still warm.
 
-We're sharing it because every team that collects business cards deserves better than retyping them.
+We're sharing it because every team that comes home with a stack of business cards deserves better than retyping them.
 
 <details>
 <summary><strong>Does this public repository expose API keys or passcodes?</strong></summary>
@@ -152,9 +155,9 @@ No. Production secrets are encrypted Cloudflare Worker secrets and have never be
 </details>
 
 <details>
-<summary><strong>Does the repository contain real business cards?</strong></summary>
+<summary><strong>Whose business cards are in the images and the film?</strong></summary>
 
-No. Real evaluation cards, ground truth and results are git-ignored. Every card in this repository is a synthetic demonstration asset.
+Real company cards, shown with each company's permission. The personal names, emails and mobile numbers printed on them were replaced with sample details before any image was made. Company names, addresses and company phone lines are the companies' own. The cards in `demo/synthetic-cards` are fully fictional. The evaluation cards, ground truth and results stay private and git-ignored.
 </details>
 
 <details>
@@ -165,7 +168,7 @@ Yes. Create your own Cloudflare resources and secrets, replace the branding and 
 
 ## Licence
 
-Code released under the [MIT Licence](LICENSE). The AAJ name and logo identify AAJ's reference deployment; please replace them with branding you are authorised to use.
+Code released under the [MIT Licence](LICENSE). The AAJ name and logo identify AAJ's reference deployment; please replace them with branding you are authorised to use. The company cards in the README images and the launch film belong to their companies and are not covered by the code licence.
 
 ---
 
