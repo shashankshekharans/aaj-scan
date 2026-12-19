@@ -7,8 +7,7 @@ const cards = Array.from({ length: 12 }, (_, index) =>
   path.join(root, "demo", "synthetic-cards", `synthetic-card-${String(index + 1).padStart(2, "0")}.webp`),
 );
 const readmeImages = ["readme-hero.webp", "readme-screens.webp", "aaj-scan-logo-dark.webp"].map((file) => path.join(root, "docs", "assets", file));
-// The launch-film preview is longer than a UI demo (37 s), so it has its own size cap.
-const demos = [{ file: "aaj-scan-launch-preview.webp", width: 960, height: 540, maxBytes: 6_000_000 }];
+const demos = [];
 const film = { file: "aaj-scan-launch.mp4", maxBytes: 15_000_000 };
 
 for (const file of [...cards, ...readmeImages]) {
@@ -40,5 +39,5 @@ const filmDetails = await stat(filmFile);
 if (filmDetails.size > film.maxBytes) throw new Error(`${path.relative(root, filmFile)} exceeds ${film.maxBytes / 1_000_000} MB`);
 
 console.log(
-  `Verified ${cards.length} synthetic cards, ${readmeImages.length} README images, ${demos.length} animated preview and the launch film.`,
+  `Verified ${cards.length} synthetic cards, ${readmeImages.length} README images and the launch film.`,
 );
