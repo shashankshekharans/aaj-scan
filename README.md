@@ -44,10 +44,10 @@ AAJ's marketing team lived this Monday after every trade show. So we built the t
 ## Watch the film
 
 <p align="center">
-  <a href="docs/assets/aaj-scan-launch.mp4"><img src="docs/assets/aaj-scan-launch-preview.webp" alt="AAJ Scan launch film: a bundle of business cards from an expo, a contact typed by hand with a typo, then the same card read by AAJ Scan on a phone, approved and exported with the rest of the stack to a HubSpot CSV" width="960" /></a>
+  <a href="https://github.com/shashankshekharans/aaj-scan/raw/main/docs/assets/aaj-scan-launch.mp4"><img src="docs/assets/aaj-scan-launch-preview.webp" alt="AAJ Scan launch film: a bundle of business cards from an expo, a contact typed by hand with a typo, then the same card read by AAJ Scan on a phone, approved and exported with the rest of the stack to a HubSpot CSV" width="960" /></a>
 </p>
 
-<p align="center"><sub>Silent preview. <a href="docs/assets/aaj-scan-launch.mp4"><strong>Watch the full film with sound</strong></a> (MP4, 37 s).</sub></p>
+<p align="center"><sub>Silent preview. <a href="https://github.com/shashankshekharans/aaj-scan/raw/main/docs/assets/aaj-scan-launch.mp4"><strong>Download the full film with sound</strong></a> (MP4, 37 s, 11 MB).</sub></p>
 
 Thirty-seven seconds, one Monday. The stack lands, a contact gets typed by hand with a typo, then the same card goes through AAJ Scan: read, flagged, approved and exported with the rest of the stack.
 
